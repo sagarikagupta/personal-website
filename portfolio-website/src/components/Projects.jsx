@@ -3,13 +3,14 @@ import Card from './Card'
 import mypicture from '../assets/image.png'
 import gamepicture from '../assets/block game.png'
 import P2Ppicture from '../assets/filesharingimage.png'
+import pipelinePicture from '../assets/pipeline-map.svg'
 
 const projects = [
     {
         title: "Global Pipeline Network",
         description: "Full stack geospatial visualization platform rendering 1.5M+ global pipeline features with WebGL vector tiles. Python ETL scripts cleaned 50GB+ of data and removed 900,000+ malformed features, and PMTiles on Cloudflare R2 cut spatial queries to sub second response times.",
         link: "https://github.com/sagarikagupta",
-        image: mypicture,
+        image: pipelinePicture,
         tags: ["TypeScript", "React", "Python", "MapLibreGL", "Cloudflare R2"],
     },
     {
