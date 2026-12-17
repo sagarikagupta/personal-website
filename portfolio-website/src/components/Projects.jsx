@@ -56,7 +56,7 @@ const projects = [
 const Projects = () => {
     return (
         <div id="projects" className='bg-[oklch(var(--b2))] z-10 py-20 px-6' style={{ scrollMarginTop: '60px' }}>
-            <h1 className="text-5xl font-bold text-center pb-12">My <span style={{ color: "oklch(var(--s))" }}>Projects</span></h1>
+            <h1 className="text-4xl md:text-5xl font-bold text-center pb-12">My <span style={{ color: "oklch(var(--s))" }}>Projects</span></h1>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto items-stretch">
                 {projects.map((project) => (
                     <Card key={project.title} {...project} />

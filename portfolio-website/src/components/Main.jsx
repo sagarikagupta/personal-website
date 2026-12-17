@@ -61,7 +61,7 @@ const Main = () => {
       <div id="main" className="hero min-h-screen relative px-6 pt-24 pb-16">
         <div className="hero-content relative z-10 flex flex-col lg:flex-row items-center lg:items-start">
           <div className={`max-w-md mx-auto transition-opacity duration-1000 ${fadeInH1 ? 'opacity-100' : 'opacity-0'}`}>
-            <h1 className="text-6xl md:text-8xl font-bold leading-tight">
+            <h1 className="text-5xl md:text-8xl font-bold leading-tight">
               Hi, I'm <span style={{ color: 'oklch(var(--s))' }}>Sagarika</span>
             </h1>
             <div className={`pt-4 transition-opacity duration-1000 ${fadeInH2 ? 'opacity-100' : 'opacity-0'}`}>
@@ -118,7 +118,7 @@ const Main = () => {
             </button>
           </div>
           <div
-            className={`w-80 h-80 mx-auto mt-4 rounded-full overflow-hidden ring-4 ring-[oklch(var(--s))] shadow-2xl transition-opacity duration-1000 ${fadeInImage ? 'opacity-100' : 'opacity-0'}`}
+            className={`w-64 h-64 md:w-80 md:h-80 mx-auto mt-4 rounded-full overflow-hidden ring-4 ring-[oklch(var(--s))] shadow-2xl transition-opacity duration-1000 ${fadeInImage ? 'opacity-100' : 'opacity-0'}`}
           >
             <img
               className="w-full h-full object-cover rounded-full"

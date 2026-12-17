@@ -18,7 +18,7 @@ const Contact = () => {
 
   return (
     <div id="contact" className="w-full h-full bg-base-100 py-20" style={{ scrollMarginTop: '60px' }}>
-      <h1 className="text-center text-white text-5xl font-bold tracking-wide mb-12">
+      <h1 className="text-center text-white text-4xl md:text-5xl font-bold tracking-wide mb-12">
         <span className='text-[oklch(var(--s))]'>Contact</span>
       </h1>
 

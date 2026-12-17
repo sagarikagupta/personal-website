@@ -5,7 +5,7 @@ import QuoteMachine from './QuoteMachine'; // Make sure this path is correct
 const About = () => {
   return (
     <div id="about" className="bg-base-100 px-6 py-20 flex flex-col items-center" style={{ scrollMarginTop: '60px' }}>
-      <h1 className="text-5xl font-bold text-center mb-10"><span className='text-[oklch(var(--s))]'>About</span> Me</h1>
+      <h1 className="text-4xl md:text-5xl font-bold text-center mb-10"><span className='text-[oklch(var(--s))]'>About</span> Me</h1>
       <div className="flex flex-col md:flex-row w-full max-w-6xl mx-auto items-center">
         <div className="w-full md:w-1/2 p-5">
           <div className="flex flex-col items-center md:items-start">

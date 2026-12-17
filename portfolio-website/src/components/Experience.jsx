@@ -35,7 +35,7 @@ const roles = [
 const Experience = () => {
     return (
         <div id="experience" className="bg-base-100 py-20 px-6" style={{ scrollMarginTop: '60px' }}>
-            <h1 className="text-5xl font-bold text-center pb-12">My <span className='text-[oklch(var(--s))]'>Experience</span></h1>
+            <h1 className="text-4xl md:text-5xl font-bold text-center pb-12">My <span className='text-[oklch(var(--s))]'>Experience</span></h1>
             <div className="max-w-3xl mx-auto">
                 {roles.map((role) => (
                     <div key={role.org} className="relative pl-8 pb-10 border-l-2 border-[oklch(var(--s))]/40 last:pb-0">

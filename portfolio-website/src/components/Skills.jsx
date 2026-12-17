@@ -31,7 +31,7 @@ const skills = [
 const Skills = () => {
     return (
         <div id="skills" className="bg-base-200 py-20 px-6" style={{ scrollMarginTop: '60px' }}>
-            <h1 className="text-5xl font-bold text-center text-[oklch(var(--s))] pb-12">My Skills</h1>
+            <h1 className="text-4xl md:text-5xl font-bold text-center text-[oklch(var(--s))] pb-12">My Skills</h1>
             <div className="flex flex-wrap justify-center gap-6 max-w-4xl mx-auto">
               {skills.map(({ icon, label }) => (
                 <div key={label} className="flex flex-col items-center gap-2 w-20">
