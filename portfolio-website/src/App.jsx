@@ -4,6 +4,7 @@ import Navbar from './components/Navbar'
 import Skills from './components/Skills'
 import Projects from './components/Projects'
 import About from './components/About'
+import Experience from './components/Experience'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import ReactParticles from './components/ReactParticles'
@@ -20,6 +21,7 @@ function App() {
       </div>
       <div style={{ position: 'relative', zIndex: 10 }}>
         <About />
+        <Experience />
         <Projects />
         <Skills />
         <Contact />

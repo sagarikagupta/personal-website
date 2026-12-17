@@ -47,6 +47,7 @@ const projects = [
         title: "This Website",
         description: "My personal portfolio site, built with React, Vite, and Tailwind CSS, deployed automatically to GitHub Pages on every push.",
         link: "https://github.com/sagarikagupta/personal-website",
+        live: "https://sagarikagupta.github.io/personal-website/",
         image: websitePicture,
         tags: ["React", "Vite", "Tailwind CSS"],
     },

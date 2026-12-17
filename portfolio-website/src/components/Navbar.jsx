@@ -58,6 +58,10 @@ const Navbar = () => {
                             <AiOutlineHome className='drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]' style={{ color: scrolled ? 'white' : 'white' }} size={22} />
                             <span className={`pl-2 text-xl drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] ${scrolled ? 'text-white' : 'text-white'}`}>Home</span>
                         </a>
+                        <a href='#experience' className='flex items-center mr-10 hover:scale-110 ease-in duration-200'>
+                            <BsPerson className='drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]' style={{ color: 'white' }} size={22} />
+                            <span className='pl-2 text-xl drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] text-white'>Experience</span>
+                        </a>
                         <a href='#projects' className='flex items-center mr-10 hover:scale-110 ease-in duration-200'>
                             <AiOutlineProject className='drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]' style={{ color: scrolled ? 'white' : 'white' }} size={22} />
                             <span className={`pl-2 text-xl drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] ${scrolled ? 'text-white' : 'text-white'}`}>Projects</span>
@@ -81,6 +85,7 @@ const Navbar = () => {
                 <div className="md:hidden absolute top-16 left-0 w-full bg-[oklch(var(--n))] flex flex-col items-center py-4 space-y-4 z-50">
                     <a href='#main' onClick={handleNav} className='text-white text-xl'>Home</a>
                     <a href='#about' onClick={handleNav} className='text-white text-xl'>About Me</a>
+                    <a href='#experience' onClick={handleNav} className='text-white text-xl'>Experience</a>
                     <a href='#projects' onClick={handleNav} className='text-white text-xl'>Projects</a>
                     <a href='#skills' onClick={handleNav} className='text-white text-xl'>Skills</a>
                     <a href='#contact' onClick={handleNav} className='text-white text-xl'>Contact</a>

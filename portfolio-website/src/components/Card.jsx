@@ -1,6 +1,6 @@
 import React, { useState, useRef } from "react";
 
-const Card = ({ title, description, image, link, alt, tags }) => {
+const Card = ({ title, description, image, link, alt, tags, live }) => {
   const [position, setPosition] = useState({ x: 0, y: 0 });
   const [opacity, setOpacity] = useState(0);
   const cardRef = useRef(null);
@@ -45,6 +45,11 @@ const Card = ({ title, description, image, link, alt, tags }) => {
           </div>
         )}
         <div className="card-actions justify-end pt-4">
+          {live && (
+            <a href={live} target="_blank" rel="noopener noreferrer">
+              <button className="btn btn-secondary rounded-lg">Live Demo</button>
+            </a>
+          )}
           <a href={link} target="_blank" rel="noopener noreferrer">
             <button className="btn btn-neutral hover:btn-secondary rounded-lg">View Project</button>
           </a>
