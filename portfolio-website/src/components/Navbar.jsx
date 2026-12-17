@@ -54,27 +54,27 @@ const Navbar = () => {
                 <AiOutlineMenu onClick={handleNav} className='absolute top-4 right-4 z-[99] md:hidden' />
                 <div className={`md:block hidden z-10 transition-opacity duration-1000 ${fadeInText ? "opacity-100" : "opacity-0"}`}>
                     <div className='flex items-center'>
-                        <a href='#main' className='flex items-center mr-6 hover:scale-110 ease-in duration-200'>
+                        <a href='#main' className='flex items-center mr-6 hover:scale-105 transition-transform duration-100 ease-out'>
                             <AiOutlineHome className='drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]' style={{ color: scrolled ? 'white' : 'white' }} size={22} />
                             <span className={`pl-2 text-lg drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] ${scrolled ? 'text-white' : 'text-white'}`}>Home</span>
                         </a>
-                        <a href='#about' className='flex items-center mr-6 hover:scale-110 ease-in duration-200'>
+                        <a href='#about' className='flex items-center mr-6 hover:scale-105 transition-transform duration-100 ease-out'>
                             <GrProjects className='drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]' style={{ color: scrolled ? 'white' : 'white' }} size={22} />
                             <span className={`pl-2 text-lg whitespace-nowrap drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] ${scrolled ? 'text-white' : 'text-white'}`}>About Me</span>
                         </a>
-                        <a href='#experience' className='flex items-center mr-6 hover:scale-110 ease-in duration-200'>
+                        <a href='#experience' className='flex items-center mr-6 hover:scale-105 transition-transform duration-100 ease-out'>
                             <BsPerson className='drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]' style={{ color: 'white' }} size={22} />
                             <span className='pl-2 text-lg drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] text-white'>Experience</span>
                         </a>
-                        <a href='#projects' className='flex items-center mr-6 hover:scale-110 ease-in duration-200'>
+                        <a href='#projects' className='flex items-center mr-6 hover:scale-105 transition-transform duration-100 ease-out'>
                             <AiOutlineProject className='drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]' style={{ color: scrolled ? 'white' : 'white' }} size={22} />
                             <span className={`pl-2 text-lg drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] ${scrolled ? 'text-white' : 'text-white'}`}>Projects</span>
                         </a>
-                        <a href='#skills' className='flex items-center mr-6 hover:scale-110 ease-in duration-200'>
+                        <a href='#skills' className='flex items-center mr-6 hover:scale-105 transition-transform duration-100 ease-out'>
                             <GiSkills className='drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]' style={{ color: scrolled ? 'white' : 'white' }} size={22} />
                             <span className={`pl-2 text-lg drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] ${scrolled ? 'text-white' : 'text-white'}`}>Skills</span>
                         </a>
-                        <a href='#contact' className='flex items-center hover:scale-110 ease-in duration-200'>
+                        <a href='#contact' className='flex items-center hover:scale-105 transition-transform duration-100 ease-out'>
                             <AiOutlineMail className='drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]' style={{ color: scrolled ? 'white' : 'white' }} size={22} />
                             <span className={`pl-2 text-lg drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] ${scrolled ? 'text-white' : 'text-white'}`}>Contact</span>
                         </a>
