@@ -7,6 +7,7 @@ import Contact from './Contact';
 import About from './About';
 import Footer from './Footer';
 import Resume from '../assets/sagarikaresume.pdf';
+import ProfilePicture from '../assets/picture1normal.jpg';
 import { RiFileUserLine } from 'react-icons/ri';
 
 
@@ -116,8 +117,8 @@ const Main = () => {
           >
             <img
               className="w-full h-full object-cover rounded-full"
-              src={""} 
-              alt="Your Profile"
+              src={ProfilePicture}
+              alt="Sagarika Gupta"
             />
           </div>
         </div>

@@ -45,6 +45,12 @@ const Projects = () => {
                 className="h-[650px]"
             >
                 <Card
+                    title={"Global Pipeline Network"}
+                    description={"A geospatial visualization platform built with TypeScript, React, and Python, rendering more than 1.5 million pipeline features. Python scripts cleaned and validated over 50GB of data, removing 900,000+ malformed features."}
+                    link={"https://github.com/sagarikagupta"}
+                    image={mypicture}
+                />
+                <Card
                     title={"Personal Finance Tracker"}
                     description={"A finance tracker application that allows users to easily log, categorize, and visualize their income and expenses over time."}
                     link={"https://github.com/sagarikagupta/Finance-Tracker"}

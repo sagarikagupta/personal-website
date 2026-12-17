@@ -8,9 +8,12 @@ import InputSpotlightBorder from "./InputSpotlightBorder"
 const Contact = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
-    e.target.elements.name.value = '';
-    e.target.elements.email.value = '';
-    e.target.elements.message.value = '';
+    const name = e.target.elements.name.value;
+    const email = e.target.elements.email.value;
+    const message = e.target.elements.message.value;
+    const subject = encodeURIComponent(`Website message from ${name}`);
+    const body = encodeURIComponent(`${message}\n\nFrom: ${name} (${email})`);
+    window.location.href = `mailto:sagarikagta@gmail.com?subject=${subject}&body=${body}`;
   };
 
   return (

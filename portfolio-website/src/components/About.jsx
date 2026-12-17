@@ -14,13 +14,15 @@ const About = () => {
               Hi there!
             </h2>
             <p className="text-justify text-2xl text-white">
-              I am a third-year Computer Systems Engineering student at Carleton University
-              with a passion for coding and software development. Throughout my studies, I have developed a strong foundation
-              in programming and have applied my skills to various projects, including a personal finance tracker built
-              in Python and a Block Breaker game coded in Javascript.
+              I am a third year Computer Science Honours student at Carleton University,
+              expected to graduate in April 2028. I build software with Python, TypeScript, JavaScript, C, C++, Java, and C#,
+              and I work with React, Node.js, Docker, Kubernetes, Azure, and SQL. As a Software Developer with cuHacking
+              since 2024, I design and test REST APIs and manage databases serving more than 2,000 users. I also do freelance
+              web development through Vezalo, and I built a geospatial visualization platform handling more than 1.5 million
+              features with Python data pipelines cleaning over 50GB of data.
 
-              <span className="text-justify font-bold text-2xl text-white"> I am currently seeking internship roles
-                for Winter 2025. </span>
+              <span className="text-justify font-bold text-2xl text-white"> I am currently seeking co-op and internship roles
+                for Winter 2027 and Summer 2027. </span>
             </p>
           </div>
         </div>
