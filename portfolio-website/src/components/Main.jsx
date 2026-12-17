@@ -7,7 +7,7 @@ import Contact from './Contact';
 import About from './About';
 import Footer from './Footer';
 import resumeBase64 from '../assets/resumeBase64.js';
-import ProfilePicture from '../assets/picture1normal.jpg';
+import ProfilePicture from '../assets/headshotBase64.js';
 import { RiFileUserLine } from 'react-icons/ri';
 
 
@@ -115,11 +115,11 @@ const Main = () => {
             </button>
           </div>
           <div
-            className={`w-80 h-80 mx-auto mt-4 rounded-full overflow-hidden transition-opacity duration-1000 ${fadeInImage ? 'opacity-100' : 'opacity-0'}`}
+            className={`w-80 h-80 mx-auto mt-4 rounded-full overflow-hidden ring-4 ring-[oklch(var(--s))] shadow-2xl transition-opacity duration-1000 ${fadeInImage ? 'opacity-100' : 'opacity-0'}`}
           >
             <img
-              className="w-full h-full object-cover rounded-full scale-[1.9]"
-              style={{ objectPosition: '50% 68%', transformOrigin: '50% 62%' }}
+              className="w-full h-full object-cover rounded-full"
+              style={{ objectPosition: '50% 50%' }}
               src={ProfilePicture}
               alt="Sagarika Gupta"
             />
