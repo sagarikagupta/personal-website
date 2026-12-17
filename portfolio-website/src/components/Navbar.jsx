@@ -73,7 +73,7 @@ const Navbar = () => {
                 </a>
             </div>
             <div className="flex-none">
-                <AiOutlineMenu onClick={handleNav} className='absolute top-4 right-4 z-[99] md:hidden' />
+                <button onClick={handleNav} aria-label='Menu' className='absolute top-2.5 right-3 z-[99] md:hidden p-2 text-white'><AiOutlineMenu size={30} /></button>
                 <div className={`md:block hidden z-10 transition-opacity duration-1000 ${fadeInText ? "opacity-100" : "opacity-0"}`}>
                     <div className='flex items-center'>
                         <a href='#main' className={linkClass('main')}>
@@ -104,13 +104,13 @@ const Navbar = () => {
                 </div>
             </div>
             {nav && (
-                <div className="md:hidden absolute top-16 left-0 w-full bg-[oklch(var(--n))]/90 backdrop-blur-md flex flex-col items-center py-4 space-y-4 z-50">
-                    <a href='#main' onClick={handleNav} className='text-white text-lg'>Home</a>
-                    <a href='#about' onClick={handleNav} className='text-white text-lg'>About Me</a>
-                    <a href='#experience' onClick={handleNav} className='text-white text-lg'>Experience</a>
-                    <a href='#projects' onClick={handleNav} className='text-white text-lg'>Projects</a>
-                    <a href='#skills' onClick={handleNav} className='text-white text-lg'>Skills</a>
-                    <a href='#contact' onClick={handleNav} className='text-white text-lg'>Contact</a>
+                <div className="md:hidden absolute top-full left-0 w-full bg-[oklch(var(--n))]/95 backdrop-blur-md flex flex-col items-stretch px-6 py-3 z-50 border-b border-white/10 shadow-xl">
+                    <a href='#main' onClick={handleNav} className={`text-lg py-3 px-4 rounded-xl ${active === 'main' ? 'bg-[oklch(var(--s))]/20 text-[oklch(var(--s))]' : 'text-white'}`}>Home</a>
+                    <a href='#about' onClick={handleNav} className={`text-lg py-3 px-4 rounded-xl ${active === 'about' ? 'bg-[oklch(var(--s))]/20 text-[oklch(var(--s))]' : 'text-white'}`}>About Me</a>
+                    <a href='#experience' onClick={handleNav} className={`text-lg py-3 px-4 rounded-xl ${active === 'experience' ? 'bg-[oklch(var(--s))]/20 text-[oklch(var(--s))]' : 'text-white'}`}>Experience</a>
+                    <a href='#projects' onClick={handleNav} className={`text-lg py-3 px-4 rounded-xl ${active === 'projects' ? 'bg-[oklch(var(--s))]/20 text-[oklch(var(--s))]' : 'text-white'}`}>Projects</a>
+                    <a href='#skills' onClick={handleNav} className={`text-lg py-3 px-4 rounded-xl ${active === 'skills' ? 'bg-[oklch(var(--s))]/20 text-[oklch(var(--s))]' : 'text-white'}`}>Skills</a>
+                    <a href='#contact' onClick={handleNav} className={`text-lg py-3 px-4 rounded-xl ${active === 'contact' ? 'bg-[oklch(var(--s))]/20 text-[oklch(var(--s))]' : 'text-white'}`}>Contact</a>
                 </div>
             )}
         </div>
