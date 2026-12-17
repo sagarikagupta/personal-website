@@ -67,7 +67,7 @@ const Main = () => {
             <div className={`pt-4 transition-opacity duration-1000 ${fadeInH2 ? 'opacity-100' : 'opacity-0'}`}>
               <span className="badge badge-lg bg-[oklch(var(--s))] text-white border-none px-4 py-3">Seeking Winter 2027 and Summer 2027 co-op roles</span>
             </div>
-            <h2 className={`flex text-3xl py-4 text-white transition-opacity duration-1000 ${fadeInH2 ? 'opacity-100' : 'opacity-0'}`}>
+            <h2 className={`flex text-2xl md:text-3xl py-4 text-white whitespace-nowrap min-h-[4.5rem] items-center transition-opacity duration-1000 ${fadeInH2 ? 'opacity-100' : 'opacity-0'}`}>
               <TypeAnimation
                 sequence={[
                   'Building innovative solutions.',
