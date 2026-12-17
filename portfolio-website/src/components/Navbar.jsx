@@ -67,8 +67,9 @@ const Navbar = () => {
     return (
         <div className={`navbar fixed top-0 left-0 w-full z-50 transition-all duration-300 ${scrolled ? 'bg-[oklch(var(--n))]/70 backdrop-blur-md shadow-lg' : 'bg-transparent'} text-primary-content`}>
             <div className={`flex-1 transition-opacity duration-1000 ${fadeInText ? "opacity-100" : "opacity-0"}`}>
-                <a className={`btn btn-ghost text-2xl py-2 drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] ${scrolled ? 'text-white' : 'text-white'}`}>
-                    Sagarika Gupta
+                <a href='#main' className='btn btn-ghost py-2 px-2 flex items-center gap-2'>
+                    <span className='flex items-center justify-center w-9 h-9 rounded-lg bg-[#111827] border border-[oklch(var(--s))] text-[oklch(var(--s))] font-bold text-sm'>SG</span>
+                    <span className='hidden md:inline text-lg font-semibold text-white'>Sagarika Gupta</span>
                 </a>
             </div>
             <div className="flex-none">
