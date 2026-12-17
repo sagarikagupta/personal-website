@@ -104,8 +104,8 @@ const Navbar = () => {
                 </div>
             </div>
             <div className={`md:hidden fixed inset-0 z-40 transition-opacity duration-300 ${nav ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'}`}>
-                <div className="absolute inset-0 bg-black/60 backdrop-blur-sm" onClick={handleNav} />
-                <div className={`absolute top-0 right-0 h-full w-80 max-w-[85vw] bg-[#0f172a] shadow-2xl flex flex-col transition-transform duration-300 ease-out ${nav ? 'translate-x-0' : 'translate-x-full'}`}>
+                <div className="absolute inset-0 bg-black/80 backdrop-blur-md" onClick={handleNav} />
+                <div className={`absolute top-0 right-0 h-full w-1/3 min-w-[220px] bg-[#0b2e2a] shadow-2xl flex flex-col transition-transform duration-300 ease-out ${nav ? 'translate-x-0' : 'translate-x-full'}`}>
                     <div className="flex items-center justify-between px-6 py-5 border-b border-white/10">
                         <span className="flex items-center gap-3">
                             <span className="flex items-center justify-center w-9 h-9 rounded-lg bg-[#111827] border border-[oklch(var(--s))] text-[oklch(var(--s))] font-bold text-sm">SG</span>
