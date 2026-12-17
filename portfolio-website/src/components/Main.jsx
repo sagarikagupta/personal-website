@@ -113,10 +113,11 @@ const Main = () => {
             </button>
           </div>
           <div
-            className={`w-108 h-96 mx-auto mt-4 rounded-3xl overflow-hidden transition-opacity duration-1000 ${fadeInImage ? 'opacity-100' : 'opacity-0'}`}
+            className={`w-80 h-80 mx-auto mt-4 rounded-full overflow-hidden transition-opacity duration-1000 ${fadeInImage ? 'opacity-100' : 'opacity-0'}`}
           >
             <img
-              className="w-full h-full object-cover rounded-full"
+              className="w-full h-full object-cover rounded-full scale-[1.7]"
+              style={{ objectPosition: '50% 55%' }}
               src={ProfilePicture}
               alt="Sagarika Gupta"
             />
