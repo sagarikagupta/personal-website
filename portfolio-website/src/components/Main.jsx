@@ -111,9 +111,9 @@ const Main = () => {
             </div>
             <button
               onClick={openResume}
-              className={`btn btn-neutral hover:btn-secondary mt-6 rounded-lg px-6 transition-opacity duration-1000 ${fadeInIcons ? 'opacity-100' : 'opacity-0'}`}
+              className={`btn bg-[oklch(var(--s))] hover:bg-[oklch(var(--s))]/85 text-white border-none mt-6 rounded-full px-7 shadow-lg transition-opacity duration-1000 ${fadeInIcons ? 'opacity-100' : 'opacity-0'}`}
             >
-              <RiFileUserLine size={30} />
+              <RiFileUserLine size={20} />
               Resume
             </button>
           </div>
