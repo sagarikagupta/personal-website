@@ -67,7 +67,7 @@ const Main = () => {
             <div className={`pt-4 transition-opacity duration-1000 ${fadeInH2 ? 'opacity-100' : 'opacity-0'}`}>
               <span className="badge badge-lg bg-[oklch(var(--s))] text-white border-none px-4 py-3 h-auto text-center leading-snug">Seeking Winter 2027 and Summer 2027 co-op roles</span>
             </div>
-            <h2 className={`flex justify-center lg:justify-start text-xl sm:text-2xl md:text-3xl py-2 text-white whitespace-nowrap overflow-hidden max-w-full min-h-[3rem] items-center transition-opacity duration-1000 ${fadeInH2 ? 'opacity-100' : 'opacity-0'}`}>
+            <h2 className={`flex justify-center lg:justify-start text-xl sm:text-2xl md:text-3xl py-2 text-white whitespace-nowrap overflow-hidden max-w-full h-12 items-center transition-opacity duration-1000 ${fadeInH2 ? 'opacity-100' : 'opacity-0'}`}>
               <TypeAnimation
                 sequence={[
                   'Building innovative solutions.',
@@ -98,7 +98,7 @@ const Main = () => {
                 style={{ display: 'inline-block', color: '#FFFFFF' }}
               />
             </h2>
-            <div className={`flex justify-between pt-2 max-w-[150px] mx-auto lg:mx-0 transition-opacity duration-1000 ${fadeInIcons ? 'opacity-100' : 'opacity-0'}`}>
+            <div className={`flex justify-center lg:justify-between gap-8 lg:gap-0 pt-2 w-full lg:max-w-[150px] transition-opacity duration-1000 ${fadeInIcons ? 'opacity-100' : 'opacity-0'}`}>
               <LinkItem href="https://github.com/sagarikagupta">
                 <FaGithub className="cursor-pointer" size={30} />
               </LinkItem>
