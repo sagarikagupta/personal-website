@@ -58,6 +58,10 @@ const Navbar = () => {
                             <AiOutlineHome className='drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]' style={{ color: scrolled ? 'white' : 'white' }} size={22} />
                             <span className={`pl-2 text-lg drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] ${scrolled ? 'text-white' : 'text-white'}`}>Home</span>
                         </a>
+                        <a href='#about' className='flex items-center mr-6 hover:scale-110 ease-in duration-200'>
+                            <GrProjects className='drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]' style={{ color: scrolled ? 'white' : 'white' }} size={22} />
+                            <span className={`pl-2 text-lg whitespace-nowrap drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] ${scrolled ? 'text-white' : 'text-white'}`}>About Me</span>
+                        </a>
                         <a href='#experience' className='flex items-center mr-6 hover:scale-110 ease-in duration-200'>
                             <BsPerson className='drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]' style={{ color: 'white' }} size={22} />
                             <span className='pl-2 text-lg drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] text-white'>Experience</span>
@@ -65,10 +69,6 @@ const Navbar = () => {
                         <a href='#projects' className='flex items-center mr-6 hover:scale-110 ease-in duration-200'>
                             <AiOutlineProject className='drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]' style={{ color: scrolled ? 'white' : 'white' }} size={22} />
                             <span className={`pl-2 text-lg drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] ${scrolled ? 'text-white' : 'text-white'}`}>Projects</span>
-                        </a>
-                        <a href='#about' className='flex items-center mr-6 hover:scale-110 ease-in duration-200'>
-                            <GrProjects className='drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]' style={{ color: scrolled ? 'white' : 'white' }} size={22} />
-                            <span className={`pl-2 text-lg whitespace-nowrap drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] ${scrolled ? 'text-white' : 'text-white'}`}>About Me</span>
                         </a>
                         <a href='#skills' className='flex items-center mr-6 hover:scale-110 ease-in duration-200'>
                             <GiSkills className='drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]' style={{ color: scrolled ? 'white' : 'white' }} size={22} />
