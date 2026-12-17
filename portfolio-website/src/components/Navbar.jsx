@@ -65,7 +65,7 @@ const Navbar = () => {
     }, []);
 
     return (
-        <div className={`navbar fixed top-0 left-0 right-0 w-full max-w-none px-4 md:px-8 z-50 transition-all duration-300 ${scrolled ? 'bg-[oklch(var(--n))]/70 backdrop-blur-md border-b border-white/10 shadow-lg' : 'bg-[oklch(var(--n))]/40 backdrop-blur-md'} text-primary-content`}>
+        <div className={`navbar fixed top-0 left-0 right-0 w-full max-w-none px-4 md:px-8 z-50 transition-colors duration-300 ${scrolled ? 'bg-[oklch(var(--n))]/70 backdrop-blur-md border-b border-white/10 shadow-lg' : 'bg-[oklch(var(--n))]/40 backdrop-blur-md'} text-primary-content`}>
             <div className={`flex-1 transition-opacity duration-1000 ${fadeInText ? "opacity-100" : "opacity-0"}`}>
                 <a href='#main' className='btn btn-ghost py-2 px-2 flex items-center gap-2'>
                     <span className='flex items-center justify-center w-9 h-9 rounded-lg bg-[#111827] border border-[oklch(var(--s))] text-[oklch(var(--s))] font-bold text-sm'>SG</span>
