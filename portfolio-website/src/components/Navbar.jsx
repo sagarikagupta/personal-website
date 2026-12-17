@@ -44,7 +44,7 @@ const Navbar = () => {
     }, []);
 
     return (
-        <div className={`navbar fixed top-0 left-0 w-full z-50 transition-all duration-300 ${scrolled ? 'bg-[oklch(var(--n))]' : 'bg-gradient-to-r from-gray to-gray'} text-primary-content`}>
+        <div className={`navbar fixed top-0 left-0 w-full z-50 transition-all duration-300 ${scrolled ? 'bg-[oklch(var(--n))]/70 backdrop-blur-md shadow-lg' : 'bg-transparent'} text-primary-content`}>
             <div className={`flex-1 transition-opacity duration-1000 ${fadeInText ? "opacity-100" : "opacity-0"}`}>
                 <a className={`btn btn-ghost text-2xl py-2 drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] ${scrolled ? 'text-white' : 'text-white'}`}>
                     Sagarika Gupta
@@ -82,7 +82,7 @@ const Navbar = () => {
                 </div>
             </div>
             {nav && (
-                <div className="md:hidden absolute top-16 left-0 w-full bg-[oklch(var(--n))] flex flex-col items-center py-4 space-y-4 z-50">
+                <div className="md:hidden absolute top-16 left-0 w-full bg-[oklch(var(--n))]/90 backdrop-blur-md flex flex-col items-center py-4 space-y-4 z-50">
                     <a href='#main' onClick={handleNav} className='text-white text-xl'>Home</a>
                     <a href='#about' onClick={handleNav} className='text-white text-xl'>About Me</a>
                     <a href='#experience' onClick={handleNav} className='text-white text-xl'>Experience</a>
