@@ -6,7 +6,7 @@ import Projects from './Projects';
 import Contact from './Contact';
 import About from './About';
 import Footer from './Footer';
-import Resume from '../assets/sagarikaresume.pdf';
+import resumeBase64 from '../assets/resumeBase64.js';
 import ProfilePicture from '../assets/picture1normal.jpg';
 import { RiFileUserLine } from 'react-icons/ri';
 
@@ -37,7 +37,9 @@ const Main = () => {
   const [fadeInIcons, setFadeInIcons] = useState(false);
 
   const openResume = () => {
-    window.open(Resume, '_blank');
+    const bytes = Uint8Array.from(atob(resumeBase64), (c) => c.charCodeAt(0));
+    const url = URL.createObjectURL(new Blob([bytes], { type: 'application/pdf' }));
+    window.open(url, '_blank');
   };
 
   useEffect(() => {
@@ -116,8 +118,8 @@ const Main = () => {
             className={`w-80 h-80 mx-auto mt-4 rounded-full overflow-hidden transition-opacity duration-1000 ${fadeInImage ? 'opacity-100' : 'opacity-0'}`}
           >
             <img
-              className="w-full h-full object-cover rounded-full scale-[1.7]"
-              style={{ objectPosition: '50% 55%' }}
+              className="w-full h-full object-cover rounded-full scale-[1.9]"
+              style={{ objectPosition: '50% 68%', transformOrigin: '50% 62%' }}
               src={ProfilePicture}
               alt="Sagarika Gupta"
             />
