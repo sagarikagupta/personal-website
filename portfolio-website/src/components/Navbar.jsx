@@ -77,27 +77,27 @@ const Navbar = () => {
                     <div className='flex items-center'>
                         <a href='#main' className={linkClass('main')}>
                             <AiOutlineHome className='drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]'  size={22} />
-                            <span className={`pl-2 text-lg drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] ${scrolled ? 'text-white' : 'text-white'}`}>Home</span>
+                            <span className='pl-2 text-lg'>Home</span>
                         </a>
                         <a href='#about' className={linkClass('about')}>
                             <GrProjects className='drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]'  size={22} />
-                            <span className={`pl-2 text-lg whitespace-nowrap drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] ${scrolled ? 'text-white' : 'text-white'}`}>About Me</span>
+                            <span className='pl-2 text-lg whitespace-nowrap'>About Me</span>
                         </a>
                         <a href='#experience' className={linkClass('experience')}>
                             <BsPerson className='drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]'  size={22} />
-                            <span className='pl-2 text-lg drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] '>Experience</span>
+                            <span className='pl-2 text-lg'>Experience</span>
                         </a>
                         <a href='#projects' className={linkClass('projects')}>
                             <AiOutlineProject className='drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]'  size={22} />
-                            <span className={`pl-2 text-lg drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] ${scrolled ? 'text-white' : 'text-white'}`}>Projects</span>
+                            <span className='pl-2 text-lg'>Projects</span>
                         </a>
                         <a href='#skills' className={linkClass('skills')}>
                             <GiSkills className='drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]'  size={22} />
-                            <span className={`pl-2 text-lg drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] ${scrolled ? 'text-white' : 'text-white'}`}>Skills</span>
+                            <span className='pl-2 text-lg'>Skills</span>
                         </a>
                         <a href='#contact' className={linkClass('contact')}>
                             <AiOutlineMail className='drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)]'  size={22} />
-                            <span className={`pl-2 text-lg drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.8)] ${scrolled ? 'text-white' : 'text-white'}`}>Contact</span>
+                            <span className='pl-2 text-lg'>Contact</span>
                         </a>
                     </div>
                 </div>
