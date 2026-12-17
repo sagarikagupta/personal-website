@@ -8,6 +8,8 @@ import Experience from './components/Experience'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import ReactParticles from './components/ReactParticles'
+import Reveal from './components/Reveal'
+import BackToTop from './components/BackToTop'
 
 
 function App() {
@@ -20,12 +22,13 @@ function App() {
         <Main />
       </div>
       <div style={{ position: 'relative', zIndex: 10 }}>
-        <About />
-        <Experience />
-        <Projects />
-        <Skills />
-        <Contact />
+        <Reveal><About /></Reveal>
+        <Reveal><Experience /></Reveal>
+        <Reveal><Projects /></Reveal>
+        <Reveal><Skills /></Reveal>
+        <Reveal><Contact /></Reveal>
         <Footer />
+        <BackToTop />
       </div>
       
     </div>
