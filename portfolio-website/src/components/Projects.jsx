@@ -1,74 +1,63 @@
-import React, { useRef } from 'react'
+import React from 'react'
 import Card from './Card'
-import Carousel from 'react-multi-carousel'
-import 'react-multi-carousel/lib/styles.css'
 import mypicture from '../assets/image.png'
 import gamepicture from '../assets/block game.png'
 import P2Ppicture from '../assets/filesharingimage.png'
 
+const projects = [
+    {
+        title: "Global Pipeline Network",
+        description: "Full stack geospatial visualization platform rendering 1.5M+ global pipeline features with WebGL vector tiles. Python ETL scripts cleaned 50GB+ of data and removed 900,000+ malformed features, and PMTiles on Cloudflare R2 cut spatial queries to sub second response times.",
+        link: "https://github.com/sagarikagupta",
+        image: mypicture,
+        tags: ["TypeScript", "React", "Python", "MapLibreGL", "Cloudflare R2"],
+    },
+    {
+        title: "AI Video Streaming Platform",
+        description: "An agentic live streaming engine that watches streams in real time with vision models, enabling semantic search over video, automated clipping, and instant visual Q&A through vector indexed frames.",
+        link: "https://github.com/sagarikagupta/AI-Video-Streaming-Platform",
+        image: mypicture,
+        tags: ["Python", "Go", "WebRTC", "Vision LLMs", "RAG"],
+    },
+    {
+        title: "Personal Finance Tracker",
+        description: "A finance tracker application that allows users to easily log, categorize, and visualize their income and expenses over time.",
+        link: "https://github.com/sagarikagupta/Finance-Tracker",
+        image: mypicture,
+        tags: ["Python"],
+    },
+    {
+        title: "Breakout Game",
+        description: "A paddle and ball game where the player controls a paddle to prevent the ball from falling while breaking blocks to progress through levels.",
+        link: "https://github.com/sagarikagupta/brick-breaker-game",
+        image: gamepicture,
+        tags: ["JavaScript"],
+    },
+    {
+        title: "Peer to Peer File Sharing System",
+        description: "A peer to peer file sharing system in Python for decentralized file sharing in chunks for users over a network.",
+        link: "https://github.com/sagarikagupta/Peer-to-peer-File-Sharing-System",
+        image: P2Ppicture,
+        tags: ["Python", "Networking"],
+    },
+    {
+        title: "This Website",
+        description: "My personal portfolio site, built with React, Vite, and Tailwind CSS, deployed automatically to GitHub Pages on every push.",
+        link: "https://github.com/sagarikagupta/personal-website",
+        image: mypicture,
+        tags: ["React", "Vite", "Tailwind CSS"],
+    },
+]
+
 const Projects = () => {
-
-    const paragraphRef = useRef(null)
-
-    const responsive = {
-        superLargeDesktop: {
-            // the naming can be any, depends on you.
-            breakpoint: { max: 4000, min: 3000 },
-            items: 5,
-        },
-        desktop: {
-            breakpoint: { max: 3000, min: 1024 },
-            items: 3,
-        },
-        tablet: {
-            breakpoint: { max: 1024, min: 464 },
-            items: 2,
-        },
-        mobile: {
-            breakpoint: { max: 464, min: 0 },
-            items: 1,
-        },
-    };
-
     return (
-        <div id="projects" className='bg-[oklch(var(--b2))] z-10 py-20' style={{ scrollMarginTop: '60px' }}>
+        <div id="projects" className='bg-[oklch(var(--b2))] z-10 py-20 px-6' style={{ scrollMarginTop: '60px' }}>
             <h1 className="text-5xl font-bold text-center pb-12">My <span style={{ color: "oklch(var(--s))" }}>Projects</span></h1>
-            <Carousel
-                responsive={responsive}
-                swipeable={false}
-                draggable={false}
-                showDots={true}
-                ssr={true} // means to render carousel on server-side.
-                infinite={true}
-                dotListClass="custom-dot-list-style"
-                itemClass="carousel-item-padding-40-px"
-                className="h-[650px]"
-            >
-                <Card
-                    title={"Global Pipeline Network"}
-                    description={"A geospatial visualization platform built with TypeScript, React, and Python, rendering more than 1.5 million pipeline features. Python scripts cleaned and validated over 50GB of data, removing 900,000+ malformed features."}
-                    link={"https://github.com/sagarikagupta"}
-                    image={mypicture}
-                />
-                <Card
-                    title={"Personal Finance Tracker"}
-                    description={"A finance tracker application that allows users to easily log, categorize, and visualize their income and expenses over time."}
-                    link={"https://github.com/sagarikagupta/Finance-Tracker"}
-                    image={mypicture}
-                />
-                <Card
-                    title={"Breakout Game"}
-                    description={"A paddle-and-ball game where the player controls a paddle to prevent the ball from falling while breaking blocks to progress through levels."}
-                    link={"https://github.com/sagarikagupta/brick-breaker-game"}
-                    image={gamepicture}
-                />
-                <Card 
-                    title={"Peer-to-Peer File Sharing System"}
-                    description={"A Peer-to-Peer file-sharing system in Python for decentralized file sharing in chunks for users over a network."}
-                    link={"https://github.com/sagarikagupta/Peer-to-peer-File-Sharing-System"}
-                    image={P2Ppicture}
-                />
-            </Carousel>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto items-stretch">
+                {projects.map((project) => (
+                    <Card key={project.title} {...project} />
+                ))}
+            </div>
         </div>
     )
 }
