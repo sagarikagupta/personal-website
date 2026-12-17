@@ -104,14 +104,26 @@ const Navbar = () => {
                 </div>
             </div>
             <div className={`md:hidden fixed inset-0 z-40 transition-opacity duration-300 ${nav ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'}`}>
-                <div className="absolute inset-0 bg-black/60" onClick={handleNav} />
-                <div className={`absolute top-0 right-0 h-full w-72 max-w-[80vw] bg-[oklch(var(--n))]/95 backdrop-blur-md shadow-2xl flex flex-col px-6 py-20 transition-transform duration-300 ease-out ${nav ? 'translate-x-0' : 'translate-x-full'}`}>
-                    <a href='#main' onClick={handleNav} className={`text-lg py-3 px-4 rounded-xl ${active === 'main' ? 'bg-[oklch(var(--s))]/20 text-[oklch(var(--s))]' : 'text-white'}`}>Home</a>
-                    <a href='#about' onClick={handleNav} className={`text-lg py-3 px-4 rounded-xl ${active === 'about' ? 'bg-[oklch(var(--s))]/20 text-[oklch(var(--s))]' : 'text-white'}`}>About Me</a>
-                    <a href='#experience' onClick={handleNav} className={`text-lg py-3 px-4 rounded-xl ${active === 'experience' ? 'bg-[oklch(var(--s))]/20 text-[oklch(var(--s))]' : 'text-white'}`}>Experience</a>
-                    <a href='#projects' onClick={handleNav} className={`text-lg py-3 px-4 rounded-xl ${active === 'projects' ? 'bg-[oklch(var(--s))]/20 text-[oklch(var(--s))]' : 'text-white'}`}>Projects</a>
-                    <a href='#skills' onClick={handleNav} className={`text-lg py-3 px-4 rounded-xl ${active === 'skills' ? 'bg-[oklch(var(--s))]/20 text-[oklch(var(--s))]' : 'text-white'}`}>Skills</a>
-                    <a href='#contact' onClick={handleNav} className={`text-lg py-3 px-4 rounded-xl ${active === 'contact' ? 'bg-[oklch(var(--s))]/20 text-[oklch(var(--s))]' : 'text-white'}`}>Contact</a>
+                <div className="absolute inset-0 bg-black/60 backdrop-blur-sm" onClick={handleNav} />
+                <div className={`absolute top-0 right-0 h-full w-80 max-w-[85vw] bg-[#0f172a] shadow-2xl flex flex-col transition-transform duration-300 ease-out ${nav ? 'translate-x-0' : 'translate-x-full'}`}>
+                    <div className="flex items-center justify-between px-6 py-5 border-b border-white/10">
+                        <span className="flex items-center gap-3">
+                            <span className="flex items-center justify-center w-9 h-9 rounded-lg bg-[#111827] border border-[oklch(var(--s))] text-[oklch(var(--s))] font-bold text-sm">SG</span>
+                            <span className="text-white font-semibold">Sagarika Gupta</span>
+                        </span>
+                        <button onClick={handleNav} aria-label="Close menu" className="p-2 text-white/80 hover:text-white"><AiOutlineClose size={24} /></button>
+                    </div>
+                    <nav className="flex flex-col px-4 py-4 gap-1">
+                        {[['main','Home'],['about','About Me'],['experience','Experience'],['projects','Projects'],['skills','Skills'],['contact','Contact']].map(([id,label]) => (
+                            <a key={id} href={`#${id}`} onClick={handleNav} className={`flex items-center justify-between text-base font-medium py-3.5 px-4 rounded-xl transition-colors ${active === id ? 'bg-[oklch(var(--s))]/15 text-[oklch(var(--s))]' : 'text-white/85 hover:bg-white/5'}`}>
+                                {label}
+                                {active === id && <span className="w-2 h-2 rounded-full bg-[oklch(var(--s))]" />}
+                            </a>
+                        ))}
+                    </nav>
+                    <div className="mt-auto px-6 py-6 border-t border-white/10">
+                        <p className="text-sm text-white/50">Seeking Winter 2027 and Summer 2027 co-op roles</p>
+                    </div>
                 </div>
             </div>
         </div>
