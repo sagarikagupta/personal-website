@@ -17,8 +17,8 @@ const Contact = () => {
   };
 
   return (
-    <div id="contact" className="w-full h-full bg-base-100" style={{ scrollMarginTop: '60px' }}>
-      <h1 className="text-center text-white text-6xl font-bold tracking-wide mb-10 pt-10">
+    <div id="contact" className="w-full h-full bg-base-100 py-20" style={{ scrollMarginTop: '60px' }}>
+      <h1 className="text-center text-white text-5xl font-bold tracking-wide mb-12">
         <span className='text-[oklch(var(--s))]'>Contact</span>
       </h1>
 
@@ -31,7 +31,7 @@ const Contact = () => {
         >
           <input
             type="text"
-            className="p-3 bg-base-100 text-black border border-gray-600"
+            className="p-3 bg-base-200 text-white border border-gray-600 rounded-lg focus:outline-none focus:border-[oklch(var(--s))]"
             id="name"
             placeholder="Name"
             name="name"
@@ -39,21 +39,21 @@ const Contact = () => {
           />
           <input
             type="email"
-            className="p-3 bg-base-100 text-black border border-gray-600"
+            className="p-3 bg-base-200 text-white border border-gray-600 rounded-lg focus:outline-none focus:border-[oklch(var(--s))]"
             id="email"
             placeholder="Email"
             name="email"
             required
           />
           <textarea
-            className="p-3 bg-base-100 text-black border border-gray-600"
+            className="p-3 bg-base-200 text-white border border-gray-600 rounded-lg focus:outline-none focus:border-[oklch(var(--s))]"
             rows="10"
             placeholder="Message"
             name="message"
             required
           ></textarea>
           <button
-            className="bg-white text-black p-3 rounded mt-4 hover:bg-[oklch(var(--n))] hover:text-[oklch(var(--nc))] transition duration-200"
+            className="bg-[oklch(var(--s))] text-white p-3 rounded-lg mt-4 hover:bg-[oklch(var(--n))] hover:text-[oklch(var(--nc))] transition duration-200"
             id="submit"
             type="submit"
           >

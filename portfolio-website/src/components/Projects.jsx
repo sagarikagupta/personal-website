@@ -31,8 +31,8 @@ const Projects = () => {
     };
 
     return (
-        <div id="projects" className='bg-[oklch(var(--b2))] z-10' style={{ scrollMarginTop: '60px' }}>
-            <h1 className="text-6xl font-bold text-center pt-10">My <span style={{ color: "oklch(var(--s))" }}>Projects</span></h1>
+        <div id="projects" className='bg-[oklch(var(--b2))] z-10 py-20' style={{ scrollMarginTop: '60px' }}>
+            <h1 className="text-5xl font-bold text-center pb-12">My <span style={{ color: "oklch(var(--s))" }}>Projects</span></h1>
             <Carousel
                 responsive={responsive}
                 swipeable={false}

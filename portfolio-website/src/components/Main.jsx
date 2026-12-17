@@ -58,10 +58,10 @@ const Main = () => {
 
   return (
     <>
-      <div className="hero min-h-screen relative">
+      <div id="main" className="hero min-h-screen relative px-6 pt-24 pb-16">
         <div className="hero-content relative z-10 flex flex-col lg:flex-row items-center lg:items-start">
           <div className={`max-w-md mx-auto transition-opacity duration-1000 ${fadeInH1 ? 'opacity-100' : 'opacity-0'}`}>
-            <h1 className="text-8xl font-bold">
+            <h1 className="text-6xl md:text-8xl font-bold leading-tight">
               Hi, I'm <span style={{ color: 'oklch(var(--s))' }}>Sagarika</span>
             </h1>
             <h2 className={`flex text-3xl py-4 text-white transition-opacity duration-1000 ${fadeInH2 ? 'opacity-100' : 'opacity-0'}`}>
@@ -108,7 +108,7 @@ const Main = () => {
             </div>
             <button
               onClick={openResume}
-              className={`btn btn-neutral hover:btn-secondary mt-4 rounded-none transition-opacity duration-1000 ${fadeInIcons ? 'opacity-100' : 'opacity-0'}`}
+              className={`btn btn-neutral hover:btn-secondary mt-6 rounded-lg px-6 transition-opacity duration-1000 ${fadeInIcons ? 'opacity-100' : 'opacity-0'}`}
             >
               <RiFileUserLine size={30} />
               Resume

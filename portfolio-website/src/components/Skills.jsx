@@ -18,8 +18,8 @@ import {
 
 const Skills = () => {
     return (
-        <div id="skills" className="bg-base-200 py-10" style={{ scrollMarginTop: '60px' }}>
-            <h1 className="text-6xl font-bold text-center text-[oklch(var(--s))] pb-8">My Skills</h1>
+        <div id="skills" className="bg-base-200 py-20" style={{ scrollMarginTop: '60px' }}>
+            <h1 className="text-5xl font-bold text-center text-[oklch(var(--s))] pb-12">My Skills</h1>
             <div className="flex flex-wrap justify-center gap-4 px-4">
               <CircleIcon icon={FaPython} />
               <CircleIcon icon={FaJava} />

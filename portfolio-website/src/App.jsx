@@ -19,8 +19,8 @@ function App() {
         <Main />
       </div>
       <div style={{ position: 'relative', zIndex: 10 }}>
-        <Projects />
         <About />
+        <Projects />
         <Skills />
         <Contact />
         <Footer />

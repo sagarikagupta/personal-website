@@ -33,6 +33,7 @@ const Footer = () => {
           </a>
         </div>
       </div>
+    <p className="pb-6 text-sm text-white/60">© {new Date().getFullYear()} Sagarika Gupta. Built with React.</p>
     </footer>
   );
 };

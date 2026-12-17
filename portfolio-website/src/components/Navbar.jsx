@@ -77,6 +77,15 @@ const Navbar = () => {
                     </div>
                 </div>
             </div>
+            {nav && (
+                <div className="md:hidden absolute top-16 left-0 w-full bg-[oklch(var(--n))] flex flex-col items-center py-4 space-y-4 z-50">
+                    <a href='#main' onClick={handleNav} className='text-white text-xl'>Home</a>
+                    <a href='#about' onClick={handleNav} className='text-white text-xl'>About Me</a>
+                    <a href='#projects' onClick={handleNav} className='text-white text-xl'>Projects</a>
+                    <a href='#skills' onClick={handleNav} className='text-white text-xl'>Skills</a>
+                    <a href='#contact' onClick={handleNav} className='text-white text-xl'>Contact</a>
+                </div>
+            )}
         </div>
     )
 }

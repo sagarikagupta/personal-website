@@ -2,6 +2,15 @@
 @tailwind components;
 @tailwind utilities;
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    font-family: 'Anta', sans-serif;
+    font-family: 'Roboto', system-ui, sans-serif;
+}
+
+::selection {
+    background: oklch(var(--s));
+    color: oklch(var(--sc));
 }
