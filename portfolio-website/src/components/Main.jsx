@@ -59,15 +59,15 @@ const Main = () => {
   return (
     <>
       <div id="main" className="hero min-h-screen relative px-6 pt-24 pb-16">
-        <div className="hero-content relative z-10 flex flex-col lg:flex-row items-center lg:items-start">
-          <div className={`max-w-md mx-auto transition-opacity duration-1000 ${fadeInH1 ? 'opacity-100' : 'opacity-0'}`}>
+        <div className="hero-content relative z-10 flex flex-col-reverse lg:flex-row items-center text-center lg:text-left gap-8">
+          <div className={`max-w-md mx-auto lg:mx-0 transition-opacity duration-1000 ${fadeInH1 ? 'opacity-100' : 'opacity-0'}`}>
             <h1 className="text-5xl md:text-8xl font-bold leading-tight">
               Hi, I'm <span style={{ color: 'oklch(var(--s))' }}>Sagarika</span>
             </h1>
             <div className={`pt-4 transition-opacity duration-1000 ${fadeInH2 ? 'opacity-100' : 'opacity-0'}`}>
-              <span className="badge badge-lg bg-[oklch(var(--s))] text-white border-none px-4 py-3">Seeking Winter 2027 and Summer 2027 co-op roles</span>
+              <span className="badge badge-lg bg-[oklch(var(--s))] text-white border-none px-4 py-3 h-auto text-center leading-snug">Seeking Winter 2027 and Summer 2027 co-op roles</span>
             </div>
-            <h2 className={`flex text-2xl md:text-3xl py-4 text-white whitespace-nowrap min-h-[4.5rem] items-center transition-opacity duration-1000 ${fadeInH2 ? 'opacity-100' : 'opacity-0'}`}>
+            <h2 className={`flex justify-center lg:justify-start text-xl sm:text-2xl md:text-3xl py-4 text-white whitespace-nowrap min-h-[4.5rem] items-center transition-opacity duration-1000 ${fadeInH2 ? 'opacity-100' : 'opacity-0'}`}>
               <TypeAnimation
                 sequence={[
                   'Building innovative solutions.',
